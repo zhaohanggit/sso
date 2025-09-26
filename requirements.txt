@@ -1,0 +1,4 @@
+Flask
+suds-py3
+xmltodict
+pycryptodome
